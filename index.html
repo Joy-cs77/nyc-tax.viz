@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>What are you paying for in an NYC taxi?</title>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Midday taxi trips are the shortest of the day, but slow traffic and flat fees take over 40% of what you pay</h1>
+  <p class="subtitle">
+    Typical NYC yellow-taxi trip distance by pickup hour, September 2026.
+    Darker bars mean a larger share of the fare was spent in slow traffic.
+    Hover over any hour to see the full price breakdown, weekday vs. weekend.
+  </p>
+
+  <div id="key"></div>
+  <div id="chart"></div>
+
+  <p class="source">
+    Source: NYC Taxi &amp; Limousine Commission (TLC) Trip Record Data, September 2026 (200,000-trip sample;
+    122,014 standard-rate yellow-taxi trips after cleaning). Traffic share is estimated from TLC meter rates
+    ($3.00 start, $0.70 per 1/5 mile above 12 mph or per minute below 12 mph) and is a conservative
+    (lower-bound) estimate.
+  </p>
+
+  <div class="tooltip" id="tooltip"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

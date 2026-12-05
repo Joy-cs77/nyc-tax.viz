@@ -1,0 +1,31 @@
+body { font-family: system-ui, sans-serif; color: #191919; margin: 24px; }
+h1 { font-size: 26px; max-width: 980px; line-height: 1.25; margin-bottom: 8px; }
+.subtitle { font-size: 15px; color: #444; max-width: 900px; margin: 0 0 10px; line-height: 1.4; }
+.source { font-size: 12px; color: #666; max-width: 900px; margin-top: 8px; line-height: 1.4; }
+#chart { display: flex; gap: 24px; flex-wrap: wrap; }
+
+.axis text { font-size: 11px; fill: #666; }
+.axis line { stroke: #ccc; }
+.axis .domain { display: none; }
+.axis-title { font-size: 12px; fill: #666; }
+.panel-title { font-size: 14px; font-weight: 600; fill: #191919; }
+.key-text { font-size: 12px; fill: #444; }
+
+.bar.active { stroke: #191919; stroke-width: 2; }   /* hover = outline (color carries data) */
+
+/* Annotations */
+.note { pointer-events: none; }
+.note path { fill: none; stroke: #191919; stroke-width: 1; }
+.note text { font-size: 12px; fill: #191919; }
+
+/* Tooltip */
+.tooltip { position: absolute; pointer-events: none; opacity: 0;
+           background: #fff; border: 1px solid #ddd; border-radius: 6px;
+           padding: 8px 10px; font-size: 12px; box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+.tooltip table { border-collapse: collapse; margin-top: 4px; }
+.tooltip td { padding: 1px 6px; text-align: right; white-space: nowrap; }
+.tooltip td:first-child { text-align: left; padding-left: 0; }
+.tooltip .pct { color: #888; }
+.tooltip .sep td { border-top: 1px solid #eee; padding-top: 3px; }
+.tooltip .ctx td:first-child { color: #666; }
+.swatch { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; }
